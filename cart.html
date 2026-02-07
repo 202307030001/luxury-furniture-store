@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart | The House of Luxury</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">THE HOUSE OF LUXURY</div>
+  <div class="nav-icons">
+    <a href="index.html">🏠</a>
+    <a href="cart.html" class="cart-icon">
+      🛒 <span id="cart-count">0</span>
+    </a>
+  </div>
+</header>
+
+<section class="cart-container">
+  <h1>Your Shopping Cart</h1>
+  <div id="cart-items"></div>
+
+  <div class="cart-summary">
+    <h2>Total: ₹<span id="total-price">0</span></h2>
+    <button class="checkout-btn">Proceed to Checkout</button>
+  </div>
+</section>
+
+<script src="js/cart.js"></script>
+</body>
+</html>
